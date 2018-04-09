@@ -4,7 +4,8 @@
   * 2Sum(Pair Sum),3Sum(Triplet) 
 ```
 #2Sum: Let Array be {1, 4, 45, 6, 10, -8} and sum to find be 16
-#3Sum: if the given array is {12, 3, 4, 1, 6, 9} and given sum is 24, then there is a triplet (12, 3 and 9) present in array whose sum is 24.
+#3Sum: if the given array is {12, 3, 4, 1, 6, 9} and given sum is 24, 
+then there is a triplet (12, 3 and 9) present in array whose sum is 24.
 ```
   * Minimum size subarray sum and Maximum size subarray sum.
   * 
