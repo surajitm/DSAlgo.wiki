@@ -1,5 +1,5 @@
 # Arrays:
- ## Two pointers:
+ ## Two pointers & subarray:
  
   * 2Sum(Pair Sum),3Sum(Triplet) 
 ```
@@ -7,6 +7,17 @@
 #3Sum: if the given array is {12, 3, 4, 1, 6, 9} and given sum is 24, 
 then there is a triplet (12, 3 and 9) present in array whose sum is 24.
 ```
+  * Find subarray with given sum.
+```
+Input: arr[] = {1, 4, 20, 3, 10, 5}, sum = 33
+Ouptut: Sum found between indexes 2 and 4
+
+Input: arr[] = {1, 4, 0, 0, 3, 10, 5}, sum = 7
+Ouptut: Sum found between indexes 1 and 4
+
+Input: arr[] = {1, 4}, sum = 0
+Output: No subarray found
+``` 
   * Minimum size subarray sum and Maximum size subarray sum.
   * 
 
