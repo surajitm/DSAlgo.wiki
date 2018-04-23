@@ -87,4 +87,25 @@ In the tree every node has exactly two children except leaf node.
   * Construct binary tree from inorder and postorder traversal.
   * Construct binary tree from preorder and inorder.
   * convert sorted array into BST. 
-
+  * The minimum depth is the number of nodes along the shortest path from the root node down to the nearest leaf node.Find 
+    the minimum depth of the binary tree.
+  * Find maximum path sum of a binary tree.
+  * Check if a binary tree is a balanced binary tree.
+  * Find if a tree is symmetric ?Basically check if it is mirror of itself?
+  * Implement binary search tree iterator?
+  * Print right view of a binary tree?
+  * LCA of a BT?
+  * LCA of a BST?
+  * Serialize and deserialize a binary tree?
+  * Populating next right pointers in each node?
+  * Given n an integer number ,find out how many unique BST can be formed using n.(using DP and recursion)
+  * Find total sum of all root to leaf numbers.
+  * Given a complete binary tree ,count all nodes.
+  * Given a non-empty binary search tree and a target value, find the value in the BST that is closest to the target.
+  * Return all possible root to leaf path of a binary tree.
+  * Find Maximum depth of a binary tree.
+  * Two elements of a binary search tree (BST) are swapped by mistake. Recover the tree without changing its structure.
+  * Check if two binary tree are same or not.
+  * Find inorder successor of a binary tree.
+  * Find leaves of a binary tree.
+  * Largest BST substree?  
