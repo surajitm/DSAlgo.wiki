@@ -76,5 +76,15 @@ In the tree every node has exactly two children except leaf node.
     * How to make a BST an AVL tree.
 
 # Leetcode problem:
-  *   
+  * Print  bottom up level order of a binary tree.
+  * Print binary tree in vertical order.
+  * Convert a binary tree into mirror tree.
+  * Find Kth smallest element in BST.
+  * Longest consecutive sequence of a binary tree.
+  * Validate binary search tree.
+  * Flatten a binary tree into linkedlist.
+  * Given a binary tree and a sum, find all root-to-leaf paths where each path's sum equals the given sum.
+  * Construct binary tree from inorder and postorder traversal.
+  * Construct binary tree from preorder and inorder.
+  * convert sorted array into BST. 
 
