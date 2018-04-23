@@ -23,3 +23,58 @@ In complete binary tree each level except last one is filled.
 In the tree every node has exactly two children except leaf node.
 ```
 ### 
+
+
+# Binary tree problem:
+  * Do inorder,preorder,postorder traversal with recursion and iterative?
+  * Create a complete binary tree from an array of values?
+  * Do BFS traversal/Level order traversal of a binary tree.
+  * Do DFS of a binary tree with out using recursion/system stack.
+  * Print Depth/height of a tree.
+  * Nth preorder ,inoreder,postorder of a binary tree.
+  * Copy a mirror tree.
+  * Find number of element in a binary tree.
+  * Find number of leaf node in a binary tree.
+  * Check if two trees are identical?
+  * Convert a BT into doubly linked list.
+  * Print all possible paths from root to leaf of a BT.
+  * Find least common ancestor of a binary tree.
+  * Find max in binary tree.
+  * Search value in a binary tree.
+  * Maximum depth in a binary tree.
+  * Number of full nodes in a binary tree.
+  * Maximum length path in a binary tree.
+  * Sum of all nodes in a binary tree.
+     
+### BST:
+```
+  * What is BST?
+    * BST is a binary tree in which all the nodes are ordered in a following manner:
+       * left substree will be less than the root key
+       * Right subtree will be greater than the root key.
+       * No duplicate key allowed.
+ ```
+# Problems in a binary search tree:
+   * Create a binary search tree from sorted array.
+   * Insert,Delete,Find a node in a binary search tree.
+   * Find Min and Max in BST?
+   * Check if BT is BST?
+   * Print LCA for a BST.
+   * Trim the tree nodes which are outside the range.
+   * Print tree nodes which are in range.
+   * Find floor and ceil value for inside BST given key?
+
+# Segment tree:
+  * Segment tree is a binary tree that used to make multiple range queries and range update in an array.
+     * Usecases:
+        * Finding sum of all elements in an array in given range.
+        * Finding the maximum value of the array in a given range of index.
+        * Finding the minimum value of the array in a given range of index.
+        * Time complexity will be O(logn).
+
+# AVL Tree:
+    * How to make a BST an AVL tree.
+
+# Leetcode problem:
+  *   
+
