@@ -1,2 +1,18 @@
-# BFS
-# DFS
+# Matrix:
+  * Matrix is basically two dimensional array.
+  * Matrix problem includes DFS,BFS,DP.
+ 
+# Leetcode problem:
+  * Given a m * n matrix, if an element is 0, set its entire row and column to 0.
+  * Print a matrix in spiral order.
+  * Given an integer n, generate a square matrix filled with elements from 1 to n2 in spiral order. For example, given n = 4
+  * Search an elemnt in a 2D matrix.
+  * You are given an n x n 2D matrix representing an image.Roatate the image by 90 degree.
+  * Determine if a sudoku is valid or not?
+  * Given a m x n grid filled with non-negative numbers, find a path from top left to bottom right which minimizes the sum of all numbers along its path.
+  * A robot is located at the top-left corner of a m x n grid. It can only move either down or right at any point in time. The robot is trying to reach the bottom-right corner of the grid.
+  * Find number of island ?
+  * Given a 2D board containing 'X' and 'O', capture all regions surrounded by 'X'. A region is captured by flipping all 'O's into 'X's in that surrounded region.
+  * Design snake ladder game?
+  * Design tic-tac-toe game?
+  *  
