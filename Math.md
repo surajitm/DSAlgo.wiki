@@ -16,7 +16,8 @@
 # Leetcode problem:
   * Reverse an integer.
   * Check if a number is palindrome.
-  * Implement pow(x,n)
+  * Find all the prime factor of a number. 
+  * Implement pow(x,n) 
   * Check power of 2.
   * check power of 3.
   * check power of 4.
