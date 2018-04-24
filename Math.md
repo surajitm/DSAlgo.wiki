@@ -1,5 +1,6 @@
-# Probability-
+# Probability- 
 # Permutation and combination-
+  
 # Primality Test-
 # Euler Totient function-
 
@@ -8,6 +9,9 @@
 # Greatest Common Divisor (GCD):
 # Extended Euclidean algorithm-
 # Modular multiplicative inverse-
+
+
+
 
 # Leetcode problem:
   * Reverse an integer.
