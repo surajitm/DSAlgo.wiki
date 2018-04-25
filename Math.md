@@ -12,7 +12,7 @@
 # Leetcode problem:
   * Reverse an integer.
   * Check if a number is palindrome.
-  * Find all the prime factor of a number. 
+  * Find all the prime factor of a number. (use iterative and sieve of eratosthenes)
   * Implement pow(x,n) 
   * Check power of 2.
   * check power of 3.
