@@ -21,6 +21,7 @@
   * Check power of 2.
   * check power of 3.
   * check power of 4.
+  * GCD of more than two number.(use Euclid's formula)
   * Given a set of integer.Return all possible subset.
   * Given a set of distinct integers, S, return all possible subsets.
     Note:
