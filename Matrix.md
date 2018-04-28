@@ -2,7 +2,9 @@
   * Matrix is basically two dimensional array.
   * Matrix problem includes DFS,BFS,DP.
  
-# Leetcode problem:
+# Matrix problem:
+  * Print matrix in spiral order.
+  * Create a spiral order matrix from an array. 
   * Given a m * n matrix, if an element is 0, set its entire row and column to 0.
   * Print a matrix in spiral order.
   * Given an integer n, generate a square matrix filled with elements from 1 to n2 in spiral order. For example, given n = 4
