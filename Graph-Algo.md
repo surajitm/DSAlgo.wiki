@@ -2,7 +2,7 @@
 * Graph Searching BFS and DFS
 * Graph sorting topological sorting
 * WebCrawler BFS implementation.
-* Puzzle solving using DFS.
+* Maze solving using DFS.
 * Cycle detection using DFS.
 * Shortest Path Algorithm-> Dijkstra's ,Bellman-Ford,DAG shortest path.
 * Longest path searching.
