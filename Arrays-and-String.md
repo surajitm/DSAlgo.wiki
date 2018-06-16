@@ -1,4 +1,29 @@
 # Arrays:
+  ## Rotation:
+     * Program for rotate an array(length K) from left to the right by T times.
+     * Reversal algorithm to reverse an array.
+     * Block swap algorithm for rotating an array.
+     * Check if there is any pair of sum exist in a sorted rotated array.
+  ## Arrangement:
+     * Rearrange an array such that arr[i]=i.
+     * Move all the zeroes at the end.
+  ## Order statistics:
+     * Find the Kth largest and smallest element.
+  ## Range Queries:
+     * MO's algorithm.
+     * Array range queries for searching an element.
+  ## Optimization Problem:
+     * Find largest sum contiguous array of length K.
+     * Find min distance of two number.  
+     * Minimum number of jump required to reach the end.
+     * Size of the subarray of maximum sum.
+
+  
+     
+
+
+
+
  ## Two pointers & subarray:
  
   * 2Sum(Pair Sum),3Sum(Triplet) 
